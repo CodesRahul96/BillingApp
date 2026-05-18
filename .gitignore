@@ -1,0 +1,18 @@
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Android Studio IDE
+.idea/
+*.iml
+*.iws
+local.properties
+.navigation/
+
+# Log files
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
